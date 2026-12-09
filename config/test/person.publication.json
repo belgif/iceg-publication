@@ -1,0 +1,11 @@
+[
+    {
+        "urlref": "https://belgif.github.io/thematic/models/person",
+        "repository": "https://github.com/belgif/ICEGthema-person",
+        "branchtag": "main",
+        "name": "person",
+        "filename": "config/person.json",
+        "navigation": {},
+        "dummy": "001"
+    }
+]
